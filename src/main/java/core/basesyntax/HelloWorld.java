@@ -5,10 +5,6 @@ import core.basesyntax.model.Dog;
 import java.time.LocalDate;
 
 public class HelloWorld {
-    private String string;
-    private int variable;
-    private int age;
-    private int size;
 
     public static void main(String[] args) {
         Dog dog = new Dog();
@@ -33,13 +29,13 @@ public class HelloWorld {
     }
 
     private void initializeVariables() {
-        string = "Hello mates!";
+        String string = "Hello mates!";
         System.out.println(string);
-        variable = LocalDate.now().getYear();
+        int variable = LocalDate.now().getYear();
         System.out.println("It is " + variable + "year");
-        age = 25;
+        int age = 25;
         System.out.println("I'm " + age);
-        size = 42;
+        int size = 42;
         System.out.println("The size is " + size);
     }
 }
